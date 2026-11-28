@@ -41,12 +41,20 @@ The simulation framework is implemented in MATLAB/Simulink R2025a.
 
 Comparative simulation results between PI-Backstepping control with and without HOSM disturbance compensation.
 
-### Simulation Videos
+### Simulation Demonstrations
 
-| Configuration | Demonstration |
-|---|---|
-| Without HOSM | [Watch Simulation](videos/UAV_Formation_Animation_noHOSM.mp4) |
-| With HOSM | [Watch Simulation](videos/UAV_Formation_Animation_HOSM.mp4) |
+#### Without HOSM — Baseline Controller
+
+Formation tracking using PI-Backstepping control.
+
+https://github.com/user-attachments/assets/bfe13c4c-ef07-4868-9131-7dbff209685f
+
+#### With HOSM — Robust Controller
+
+Formation tracking using PI-Backstepping
+with a HOSM disturbance observer.
+
+https://github.com/user-attachments/assets/4efeaee4-5c13-4834-9eca-86aa87a1e0e3
 
 ## 5. Repository Structure
 
