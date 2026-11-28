@@ -100,9 +100,55 @@ The research includes controller implementation, simulation integration, compara
 - Real-time simulation
 - Hardware-in-the-loop validation
 
+
+## Research Reproduction and Implementation
+
+This project focuses on the numerical reproduction and investigation of the control framework presented in Vera Vaca et al. (2025).
+
+| Research Component | Reference |
+|---|---|
+| Nonlinear UAV Dynamic Modeling | Section 2 |
+| Leader-Follower Formation Control | Section 3 |
+| PI-Backstepping Control | Section 3 |
+| HOSM Disturbance Estimation | Section 4 |
+| Closed-Loop Stability Analysis | Section 4 |
+| Numerical Simulation | Section 5 |
+
+### Project Implementation
+
+- MATLAB/Simulink R2025a simulation framework.
+- Three-UAV leader-follower formation simulation.
+- Comparative simulations with and without HOSM.
+- MATLAB scripts for performance metric evaluation.
+- Comparative plots and result visualization.
+- Three-dimensional UAV formation animations.
+
+The numerical implementation is based on the published methodology. Exact numerical agreement with the original paper has not yet been established.
+
+
 ## 10. References
 
-Original research references and detailed implementation notes will be provided.
+This project is a research-oriented MATLAB/Simulink implementation based on the following published work:
+
+**Vera Vaca, C. V., Di Gennaro, S., Vaca García, C. C., & Acosta Lúa, C. (2025).**
+
+*Nonlinear Mathematical Modeling and Robust Control of UAV Formation Under Parametric Variations and External Disturbances.*
+
+Mathematics, 13(9), 1520.
+
+- **Publisher:** MDPI
+- **Publication date:** May 5, 2025
+- **DOI:** [10.3390/math13091520](https://doi.org/10.3390/math13091520)
+- **Access:** Open Access (CC BY 4.0)
+
+### Acknowledgments
+
+The theoretical control framework and formation control methodology are based on the referenced publication.
+
+This repository documents the MATLAB/Simulink implementation, numerical simulations, comparative analysis, and visualization of the investigated control strategies.
+
+This repository is not the official implementation of the original paper.
+
 
 ## 11. Author
 
