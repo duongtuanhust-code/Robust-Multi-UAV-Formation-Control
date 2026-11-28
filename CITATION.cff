@@ -1,0 +1,46 @@
+
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+
+title: "Robust Multi-UAV Formation Control"
+
+type: software
+
+authors:
+  - family-names: "Duong"
+    given-names: "Quoc Tuan"
+
+version: 1.0.0
+
+repository-code: "https://github.com/duongtuanhust-code/Robust-Multi-UAV-Formation-Control"
+
+abstract: "A MATLAB/Simulink research implementation of multi-UAV leader-follower formation control using PI-Backstepping and Higher-Order Sliding Mode disturbance estimation."
+
+keywords:
+  - Multi-UAV Systems
+  - Formation Control
+  - Nonlinear Control
+  - Robust Control
+  - PI-Backstepping
+  - Higher-Order Sliding Mode
+  - MATLAB
+  - Simulink
+  - Autonomous Systems
+
+references:
+  - type: article
+    title: "Nonlinear Mathematical Modeling and Robust Control of UAV Formation Under Parametric Variations and External Disturbances"
+    authors:
+      - family-names: "Vera Vaca"
+        given-names: "Claudia Veronica"
+      - family-names: "Di Gennaro"
+        given-names: "Stefano"
+      - family-names: "Vaca Garcia"
+        given-names: "Claudia Carolina"
+      - family-names: "Acosta Lua"
+        given-names: "Cuauhtemoc"
+    journal: "Mathematics"
+    year: 2025
+    volume: 13
+    issue: 9
+    doi: "10.3390/math13091520"
